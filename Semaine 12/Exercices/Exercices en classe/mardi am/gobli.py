@@ -5,7 +5,7 @@ liste_loot = ["potion", "or", "amulette", "épée", "armure"]
 
 def creer_gobelin() -> dict:
     gobelin = {
-        "pdv": random.randint(2, 8888888888888),
+        "pdv": random.randint(2, 8),
         "att": random.randint(1, 2),
         "def": random.randint(0, 1),
         "nom": "goblin"
